@@ -1,0 +1,13 @@
+model_part,mean_js_divergence,model,quarter
+llama-part1,0.0017563392027027027,llama,1
+alpaca-part1,0.0019347337162162162,alpaca,1
+vicuna-part1,0.0022264584594594594,vicuna,1
+llama-part2,0.0025337986148648646,llama,2
+alpaca-part2,0.002934734189189189,alpaca,2
+vicuna-part2,0.0036756647837837843,vicuna,2
+llama-part3,0.003755726689189189,llama,3
+alpaca-part3,0.004275101452702703,alpaca,3
+vicuna-part3,0.0055234933716216215,vicuna,3
+llama-part4,0.008474479918918918,llama,4
+alpaca-part4,0.00939658091891892,alpaca,4
+vicuna-part4,0.0087494375,vicuna,4
